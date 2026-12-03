@@ -1,5 +1,5 @@
 {
-  "last_run": 1796179556,
+  "last_run": 1796283268,
   "BTC/USD": {
     "last_alerted": {
       "bullish_double": "2026-11-06"
@@ -9,7 +9,9 @@
     "last_alerted": {}
   },
   "GBP/USD": {
-    "last_alerted": {}
+    "last_alerted": {
+      "bullish_double": "2026-12-01"
+    }
   },
   "XAU/USD": {
     "last_alerted": {
@@ -29,7 +31,7 @@
   },
   "NZD/USD": {
     "last_alerted": {
-      "bullish_double": "2026-11-14"
+      "bullish_double": "2026-12-01"
     }
   },
   "USD/JPY": {
